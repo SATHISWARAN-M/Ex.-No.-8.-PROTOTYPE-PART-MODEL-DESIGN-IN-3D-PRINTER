@@ -46,7 +46,7 @@
 ###   7.	Open the file from the USB storage and select the Print option.
 
 ## Output:
-<img width="1916" height="947" alt="image" src="https://github.com/user-attachments/assets/6d08a5a0-0363-4040-94ed-4a69fa25bcf1" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5377d71b-4cca-4243-a9dd-3ed673eb33f5" />
 
 
 ### Name:SATHISWARAN M
